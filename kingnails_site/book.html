@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Book Appointment — NB Nails Spa</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><a href="index.html"><img src="images/logo.png" alt="Logo"></a></div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="book.html" class="btn-cta">Book Appointment</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner gold-band"><div class="container"><h2>Book Appointment</h2></div></section>
+  <div class="container booking-area">
+    <p class="lead center" style="color:#d82b66;">Thank you for choosing Us, Can you please wait for Us to call you back for confirmation for your booking!</p>
+    <div class="booking-cards">
+      <div class="book-card"><img src="images/card1.jpg" alt=""><span>APPT</span></div>
+      <div class="book-card"><img src="images/card2.jpg" alt=""><span>PEDI / MANI</span></div>
+      <div class="book-card"><img src="images/card3.jpg" alt=""><span>FULL SET / REFILL</span></div>
+      <div class="book-card"><img src="images/card4.jpg" alt=""><span>DIPPING POWDER</span></div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <!-- Giới thiệu -->
+    <div class="footer-col">
+      <h3>ABOUT US</h3>
+      <p>
+        Come and be pampered with a wonderful, fun luxury treat. Our team of dedicated stylists 
+        will make sure you leave the salon looking and feeling great! Our nail salon is committed 
+        to excellent service. Please visit us at 
+        <strong>3257 N Federal Hwy, Boca Raton, FL 33431</strong>.
+      </p>
+    </div>
+
+    <!-- Liên hệ -->
+    <div class="footer-col">
+      <h3>CONTACT US</h3>
+      <p>3257 N Federal Hwy, Boca Raton, FL 33431</p>
+      <p><strong>(954) 636-4326</strong></p>
+      <p><a href="mailto:Conbang112002@gmail.com">Conbang112002@gmail.com</a></p>
+    </div>
+
+    <!-- Giờ mở cửa -->
+    <div class="footer-col">
+      <h3>BUSINESS HOURS</h3>
+      <p><strong>Mon – Sat:</strong> 9 AM – 7 PM</p>
+      <p><strong>Sun:</strong> 10 PM – 6 PM</p>
+    </div>
+
+    <!-- Map -->
+    <div class="footer-col footer-map">
+      <h3>FIND US</h3>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3587.383407501762!2d-80.0899!3d26.3819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d8d6f27e2d6c4b%3A0x6dddfb9a59d7e4b0!2s3257%20N%20Federal%20Hwy%2C%20Boca%20Raton%2C%20FL%2033431!5e0!3m2!1sen!2sus!4v1660000000000"
+        width="100%" height="200" style="border:0; border-radius:6px;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 NB NAILS SPA. All rights reserved. Designed by KEN</p>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const currentPage = window.location.pathname.split("/").pop();
+    const menuItems = document.querySelectorAll(".main-nav a");
+
+    menuItems.forEach(item => {
+      if (item.getAttribute("href") === currentPage) {
+        item.classList.add("active");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

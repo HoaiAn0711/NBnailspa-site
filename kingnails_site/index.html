@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>NB Nails Spa — Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Thêm CSS cho menu active */
+  .main-nav a.active {
+    background-color: #d4af37; /* vàng gold */
+    color: #000 !important;    /* chữ đen nổi bật */
+    border-radius: 5px;
+    padding: 6px 12px;
+    transform: scale(1.1);  
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><a href="index.html"><img src="images/logo.png" alt="Logo"></a></div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="book.html" class="btn-cta">Book Appointment</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-left">
+      <h1>BEAUTY<br> SALON FOR<br> NAILS</h1>
+      <p class="tagline">Come, Relax, and Enjoy</p>
+      <a class="btn-cta" href="services.html">Menu Services</a>
+    </div>
+    <div class="hero-right">
+      <img src="images/nails-hero.jpg" alt="Nails closeup">
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <p class="lead">At <strong>NB NAILS SPA </strong>, we take pride in delivering the highest level of customer satisfaction. Our skilled and experienced nail technicians aim to provide our clients with the highest quality of nail services tailored to each client's needs. We provide a modern and relaxing atmosphere in which every detail of your experience is attended to with care and expertise.</p>
+      <p class="muted">Please visit us at <strong>Boca Raton, Florida</strong></p>
+    </div>
+  </section>
+
+  <section class="gallery-preview">
+    <div class="container">
+      <h2 class="section-title">Our Gallery</h2>
+      <div class="grid gallery-grid">
+        <img src="images/thumb1.jpg" alt="nail 1">
+        <img src="images/thumb2.jpg" alt="nail 2">
+        <img src="images/thumb3.jpg" alt="nail 3">
+        <img src="images/thumb4.jpg" alt="nail 4">
+      </div>
+      <div class="center"><a class="btn-cta-outline" href="gallery.html">View More</a></div>
+    </div>
+  </section>
+
+  <section class="services-preview">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="grid services-grid">
+        <div class="service-card"><img src="images/manicure.jpg" alt=""><h3>Manicure &amp; Pedicure</h3></div>
+        <div class="service-card"><img src="images/lash.jpg" alt=""><h3>Lash Extension</h3></div>
+        <div class="service-card"><img src="images/waxing.jpg" alt=""><h3>Waxing</h3></div>
+        <div class="service-card"><img src="images/facial.jpg" alt=""><h3>Facial</h3></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="footer-grid">
+    <!-- Giới thiệu -->
+    <div class="footer-col">
+      <h3>ABOUT US</h3>
+      <p>
+        Come and be pampered with a wonderful, fun luxury treat. Our team of dedicated stylists 
+        will make sure you leave the salon looking and feeling great! Our nail salon is committed 
+        to excellent service. Please visit us at 
+        <strong>3257 N Federal Hwy, Boca Raton, FL 33431</strong>.
+      </p>
+    </div>
+
+    <!-- Liên hệ -->
+    <div class="footer-col">
+      <h3>CONTACT US</h3>
+      <p>3257 N Federal Hwy, Boca Raton, FL 33431</p>
+      <p1><strong>(954) 636-4326</strong></p1>
+      <p1><a href="mailto:Conbang112002@gmail.com">Conbang112002@gmail.com</a></p1>
+    </div>
+
+    <!-- Giờ mở cửa -->
+    <div class="footer-col">
+      <h3>BUSINESS HOURS</h3>
+      <p><strong>Mon – Sat:</strong> 9 AM – 7 PM</p>
+      <p><strong>Sun:</strong> 10 PM – 6 PM</p>
+    </div>
+
+    <!-- Map -->
+    <div class="footer-col footer-map">
+      <h3>FIND US</h3>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3587.383407501762!2d-80.0899!3d26.3819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d8d6f27e2d6c4b%3A0x6dddfb9a59d7e4b0!2s3257%20N%20Federal%20Hwy%2C%20Boca%20Raton%2C%20FL%2033431!5e0!3m2!1sen!2sus!4v1660000000000"
+        width="100%" height="200" style="border:0; border-radius:6px;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 NB NAILS SPA. All rights reserved. Designed by KEN</p>
+  </div>
+</footer>
+
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const currentPage = window.location.pathname.split("/").pop();
+    const menuItems = document.querySelectorAll(".main-nav a");
+
+    menuItems.forEach(item => {
+      if (item.getAttribute("href") === currentPage) {
+        item.classList.add("active");
+      }
+    });
+  });
+</script>
+</body>
+</html>
